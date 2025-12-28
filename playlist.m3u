@@ -2,3 +2,93 @@
 
 #EXTINF:-1 group-title="USA",NASA TV
 https://ntv1.akamaized.net/hls/live/2014073/NASA-TV/master.m3u8
+#EXTINF: -1 tvg-id="44" tvg-name="beIN Sports News UHD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports News UHD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/44
+#EXTINF: -1 tvg-id="22199" tvg-name="beIN SPORTS GLOBAL 4K" tvg-logo="http://138.199.27.237:8080/0tv_logo/3529.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN SPORTS GLOBAL 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/22199
+#EXTINF: -1 tvg-id="114053" tvg-name="beIN Sports 1 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 1 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114053
+#EXTINF: -1 tvg-id="114052" tvg-name="beIN Sports 2 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 2 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114052
+#EXTINF: -1 tvg-id="114050" tvg-name="beIN Sports 3 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114050
+#EXTINF: -1 tvg-id="1269945" tvg-name="beIN Sports 3 Nexus 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 Nexus 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1269945
+#EXTINF: -1 tvg-id="114049" tvg-name="beIN Sports 4 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 4 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114049
+#EXTINF: -1 tvg-id="114048" tvg-name="beIN Sports 5 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 5 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114048
+#EXTINF: -1 tvg-id="114047" tvg-name="beIN Sports 6 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 6 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114047
+#EXTINF: -1 tvg-id="114046" tvg-name="beIN Sports 7 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 7 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114046
+#EXTINF: -1 tvg-id="114045" tvg-name="beIN Sports 8 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 8 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114045
+#EXTINF: -1 tvg-id="114044" tvg-name="beIN Sports 9 4K" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 9 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114044
+#EXTINF: -1 tvg-id="117123" tvg-name="beIN Sports XTRA 1 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 1 UHD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117123
+#EXTINF: -1 tvg-id="117128" tvg-name="beIN Sports XTRA 2 UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 2 UHD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117128
+#EXTINF: -1 tvg-id="114051" tvg-name="beIN Sports 3 XTRA UHD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports 3 XTRA UHD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/114051
+#EXTINF: -1 tvg-id="1572904" tvg-name="beIN Sports XTRA 4 4K" tvg-logo="https://i.postimg.cc/4xyXKPZ1/IMG-3534.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 4 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1572904
+#EXTINF: -1 tvg-id="1572908" tvg-name="beIN Sports XTRA 5 4K" tvg-logo="https://i.postimg.cc/QNg8vV0c/IMG-3533.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 5 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1572908
+#EXTINF: -1 tvg-id="1572912" tvg-name="beIN Sports XTRA 6 4K" tvg-logo="https://i.postimg.cc/mk4btG2c/IMG-3532.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 6 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1572912
+#EXTINF: -1 tvg-id="1572916" tvg-name="beIN Sports XTRA 7 4K" tvg-logo="https://i.postimg.cc/9fS0XS7T/IMG-3531.png" group-title="|AR| ✪ BEIN SPORT 4K",beIN Sports XTRA 7 4K
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1572916
+#EXTINF: -1 tvg-id="1" tvg-name="beIN Sports 1 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 1 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1
+#EXTINF: -1 tvg-id="2" tvg-name="beIN Sports 2 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 2 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2
+#EXTINF: -1 tvg-id="4" tvg-name="beIN Sports 3 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 3 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/4
+#EXTINF: -1 tvg-id="5" tvg-name="beIN Sports 4 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 4 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/5
+#EXTINF: -1 tvg-id="6" tvg-name="beIN Sports 5 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 5 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/6
+#EXTINF: -1 tvg-id="7" tvg-name="beIN Sports 6 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 6 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/7
+#EXTINF: -1 tvg-id="8" tvg-name="beIN Sports 7 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 7 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/8
+#EXTINF: -1 tvg-id="9" tvg-name="beIN Sports 8 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 8 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/9
+#EXTINF: -1 tvg-id="10" tvg-name="beIN Sports 9 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT9HD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports 9 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/10
+#EXTINF: -1 tvg-id="117124" tvg-name="beIN Sports XTRA 1 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA1FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 1 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117124
+#EXTINF: -1 tvg-id="117129" tvg-name="beIN Sports XTRA 2 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 2 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117129
+#EXTINF: -1 tvg-id="3" tvg-name="beIN Sports XTRA 3 HD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 3 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/3
+#EXTINF: -1 tvg-id="1572902" tvg-name="beIN Sports XTRA 4 HD" tvg-logo="https://i.postimg.cc/4xyXKPZ1/IMG-3534.png" group-title="|AR| ✪ BEIN SPORT HD",beIN Sports XTRA 4 HD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1572902
+#EXTINF: -1 tvg-id="274143" tvg-name="beIN SPORTS GLOBAL SD" tvg-logo="http://138.199.27.237:8080/0tv_logo/3529.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS GLOBAL SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/274143
+#EXTINF: -1 tvg-id="2541" tvg-name="beIN Sports 1 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT1HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 1 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2541
+#EXTINF: -1 tvg-id="2540" tvg-name="beIN Sports 2 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 2 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2540
+#EXTINF: -1 tvg-id="2538" tvg-name="beIN Sports 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT3HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 3 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2538
+#EXTINF: -1 tvg-id="10795" tvg-name="beIN Sports 4 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT4HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 4 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/10795
+#EXTINF: -1 tvg-id="2536" tvg-name="beIN Sports 5 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT5HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 5 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2536
+#EXTINF: -1 tvg-id="2535" tvg-name="beIN Sports 6 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT6HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 6 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2535
+#EXTINF: -1 tvg-id="2534" tvg-name="beIN Sports 7 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT7HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 7 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2534
+#EXTINF: -1 tvg-id="2533" tvg-name="beIN Sports 8 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BEINSPORT8HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports 8 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/2533
+#EXTINF: -1 tvg-id="1100429" tvg-name="8K: beIN SP⚽RTS 9 SD" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT SD",8K: beIN SP⚽RTS 9 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1100429
+#EXTINF: -1 tvg-id="1100428" tvg-name="8K: beIN SP⚽RTS 1 XTRA SD" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12782.png?95032" group-title="|AR| ✪ BEIN SPORT SD",8K: beIN SP⚽RTS 1 XTRA SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1100428
+#EXTINF: -1 tvg-id="117131" tvg-name="beIN Sports XTRA 2 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA2HD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN Sports XTRA 2 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117131
+#EXTINF: -1 tvg-id="245834" tvg-name="beIN SPORTS XSTRA 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS XSTRA 3 SD
+http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/245834
