@@ -92,3 +92,19 @@ http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/1100428
 http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/117131
 #EXTINF: -1 tvg-id="245834" tvg-name="beIN SPORTS XSTRA 3 SD" tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/XTRA3FHD.png" group-title="|AR| ✪ BEIN SPORT SD",beIN SPORTS XSTRA 3 SD
 http://4kgood.org/8344281117826792/7mv6wkb8m8gwimx4frkr/245834
+#EXTINF:-1, ESPN HD
+http://190.131.219.67:8000/play/a0aj/index.m3u8
+#EXTINF:-1, ESPN 2 HD
+http://190.131.219.67:8000/play/a04e/index.m3u8
+#EXTINF:-1, ESPN 3 HD
+http://190.149.66.90:4000/play/a04u/index.m3u8
+#EXTINF:-1, ESPN 3 HD
+http://190.131.219.67:8000/play/a028/index.m3u8
+#EXTINF:-1, ESPN 4 HD
+http://190.131.219.67:8000/play/a09v/index.m3u8
+#EXTINF:-1, ESPN 5 HD
+http://190.131.219.67:8000/play/a04d/index.m3u8
+#EXTINF:-1, ESPN 6 HD
+http://190.149.66.90:4000/play/a04x/index.m3u8
+#EXTINF:-1, ESPN PREMIUM HD
+http://45.160.191.34:8000/play/a062
