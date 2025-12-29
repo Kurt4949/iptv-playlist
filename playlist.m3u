@@ -108,3 +108,154 @@ http://190.131.219.67:8000/play/a04d/index.m3u8
 http://190.149.66.90:4000/play/a04x/index.m3u8
 #EXTINF:-1, ESPN PREMIUM HD
 http://45.160.191.34:8000/play/a062
+############## STRANGER THINGS ###############
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP08.mp4
+
+############## STRANGER THINGS – SEASON 2 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP08.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x9
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP09.mp4
+
+############## STRANGER THINGS – SEASON 3 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP08.mp4
+
+############## STRANGER THINGS – SEASON 4 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP08.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x9
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP09.mp4############## STRANGER THINGS ###############
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 1x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS01EP08.mp4
+
+############## STRANGER THINGS – SEASON 2 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP08.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 2x9
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS02EP09.mp4
+
+############## STRANGER THINGS – SEASON 3 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 3x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS03EP08.mp4
+
+############## STRANGER THINGS – SEASON 4 ###############
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x1
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP01.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x2
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP02.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x3
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP03.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x4
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP04.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x5
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP05.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x6
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP06.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x7
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondem/OSSTRNGRTHNGS04EP07.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x8
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGTHNGS04EP08.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QpY5KqJ.jpg" group-title="STRANGER THINGS",Stranger Things 4x9
+http://cdnv4.ec.cx/RedeCanais/RedeCanais/RCServer11/ondemand/OSSTRNGRTHNGS04EP09.mp4
